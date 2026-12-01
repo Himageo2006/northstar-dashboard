@@ -1,11 +1,11 @@
-﻿app,store,status,installs_28d,installs_change_pct,monthly_active,monthly_active_change_pct,installs_lifetime,store_revenue_usd_28d
-"Benny's Farm",Google Play,Live,22500,62,11200,39,,0
-"Kingdom Rise",Google Play,Live,15000,3,9150,4,,0
-"Captain Whiskers",Google Play,Closed test,20,,1,,,0
-"Mud Engineer Pro",Google Play,Live,20,,2,100,,0
-MyMindCoach,Google Play,Live,57,10,210,-23,,0
-Ostazzi,Google Play,Live,14,40,12,20,,0
-"Benny's Farm",App Store,Live,366,,,,378,2
-"Kingdom Rise",App Store,Live,62,,,,140,0
-"Captain Whiskers",App Store,Live,45,,,,45,0
-"Mud Engineer Pro",App Store,Live,36,,,,36,0
+app,store,status,installs_28d,installs_change_pct,monthly_active,monthly_active_change_pct,installs_lifetime,store_revenue_usd_28d
+"Benny's Farm",Google Play,Live,21500,55,12900,61,,0
+Kingdom Rise,Google Play,Live,13900,-6,9380,5,,0
+Captain Whiskers,Google Play,Closed test,42,,1,,,0
+Mud Engineer Pro,Google Play,Live,22,,2,100,,0
+MyMindCoach,Google Play,Live,58,16,207,-19,,0
+Ostazzi,Google Play,Live,19,58,13,8,,0
+"Benny's Farm",App Store,Live,393,,,,408,2
+Kingdom Rise,App Store,Live,61,,,,142,0
+Captain Whiskers,App Store,Live,46,,,,46,0
+Mud Engineer Pro,App Store,Live,45,,,,45,0
