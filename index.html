@@ -37,7 +37,7 @@ body { margin: 0; background: var(--color-bg); color: var(--color-fg); font: 14p
 <script>
 // Stand-in for the claude.ai dashboard runtime: same dash.data / calc / draw calls, fed from CSV files.
 (function () {
-  const files = ['apps', 'android_daily', 'ratings', 'ios_daily', 'ads_daily', 'paid_ads', 'youtube', 'youtube_videos', 'youtube_year', 'youtube_monthly', 'youtube_top', 'youtube_hourly', 'youtube_realtime', 'snapshots'];
+  const files = ['apps', 'android_daily', 'ratings', 'ios_daily', 'ads_daily', 'paid_ads', 'youtube', 'youtube_videos', 'youtube_year', 'youtube_monthly', 'youtube_top', 'youtube_hourly', 'youtube_realtime', 'snapshots', 'ostazzi_web'];
   const src = {}, calcs = [], draws = [], hooks = [];
   const state = (id) => src[id] || { status: 'loading', data: [] };
   window.dash = {
@@ -148,7 +148,7 @@ body { margin: 0; background: var(--color-bg); color: var(--color-fg); font: 14p
     <h1>Northstar Apps Dashboard</h1>
     <p class="lede" data-read lang="en">In the last 28 days your apps got <b data-draw="t-installs" data-source="totals" data-field="installs_28d">—</b> new installs, <b data-draw="t-share" data-source="totals" data-field="android_share">—</b> of them from Google Play. In-app ads earned <b data-draw="t-adrev" data-source="totals" data-field="ad_revenue_28d">—</b>, and Apple Ads spent <b data-draw="t-spend" data-source="paid_totals" data-field="spend">—</b> in the last 7 days to win <b data-draw="t-paidinst" data-source="paid_totals" data-field="installs">—</b> iPhone installs.</p>
     <div class="asof" id="asof">Loading…</div>
-    <nav class="jump" aria-label="Sections"><a href="#today">Last 24 hours</a><a href="#attention">Needs attention</a><a href="#scorecards">App by app</a><a href="#android-chart">Android trend</a><a href="#apps">Every app</a><a href="#ios-chart">iPhone trend</a><a href="#ads">In-app ads</a><a href="#paid">Apple Ads</a><a href="#funnel">App Store funnel</a><a href="#youtube">YouTube</a><a href="#notes">Sources</a></nav>
+    <nav class="jump" aria-label="Sections"><a href="#today">Last 24 hours</a><a href="#attention">Needs attention</a><a href="#scorecards">App by app</a><a href="#android-chart">Android trend</a><a href="#apps">Every app</a><a href="#ios-chart">iPhone trend</a><a href="#ads">In-app ads</a><a href="#paid">Apple Ads</a><a href="#funnel">App Store funnel</a><a href="#youtube">YouTube</a><a href="#ostazzi">Ostazzi website</a><a href="#notes">Sources</a></nav>
   </header>
 
   <section id="kpis" aria-label="Headline numbers">
@@ -320,6 +320,18 @@ body { margin: 0; background: var(--color-bg); color: var(--color-fg); font: 14p
         <thead><tr><th data-field="title">Video</th><th data-field="published">Published</th><th data-field="status">Status</th><th class="r" data-field="views">Views</th></tr></thead>
         <tbody data-draw="yt-table"></tbody>
       </table>
+    </div>
+  </section>
+
+  <section id="ostazzi">
+    <h2>Ostazzi website</h2>
+    <p class="sub">Accounts, visits and payments from the Ostazzi server, read on 2 Dec 2026.</p>
+    <div class="tiles">
+      <div class="tile"><span class="lab">Registered accounts</span><span class="num" data-draw="ow-acc" data-source="ostazzi_web" data-where="metric=Registered accounts" data-field="value">—</span><span class="note" data-draw="ow-acc-n">—</span></div>
+      <div class="tile"><span class="lab">Visits · 7 days</span><span class="num" data-draw="ow-v7" data-source="ostazzi_web" data-where="metric=Visits · 7 days" data-field="value">—</span><span class="note" data-draw="ow-v7-n">—</span></div>
+      <div class="tile"><span class="lab">Visits · 30 days</span><span class="num" data-draw="ow-v30" data-source="ostazzi_web" data-where="metric=Visits · 30 days" data-field="value">—</span><span class="note" data-draw="ow-v30-n">—</span></div>
+      <div class="tile"><span class="lab">Pro users</span><span class="num" data-draw="ow-pro" data-source="ostazzi_web" data-where="metric=Pro users" data-field="value">—</span><span class="note" data-draw="ow-pro-n">—</span></div>
+      <div class="tile"><span class="lab">Website revenue</span><span class="num" data-draw="ow-rev" data-source="ostazzi_web" data-where="metric=Revenue (USD)" data-field="value">—</span><span class="note" data-draw="ow-rev-n">—</span></div>
     </div>
   </section>
 
@@ -658,6 +670,12 @@ ytOne('k-subs', 'Subscribers', fmtInt);
 ytOne('y-views', 'Views', fmtInt);
 ytOne('y-watch', 'Watch time (hours)', d3.format(',.1f'));
 ytOne('y-rev', 'Estimated revenue (USD)', fmtMoney);
+const owRow = (metric) => { const d = dash.data('ostazzi_web'); return d.status === 'ok' ? d.data.find((x) => x.metric === metric) || null : null; };
+for (const [k, m, f] of [['ow-acc', 'Registered accounts', fmtInt], ['ow-v7', 'Visits · 7 days', fmtInt], ['ow-v30', 'Visits · 30 days', fmtInt], ['ow-pro', 'Pro users', fmtInt], ['ow-rev', 'Revenue (USD)', fmtMoney]]) {
+  dash.draw(k, (el) => { const r = owRow(m); setText(el, r && r.value !== null ? f(+r.value) : '—'); });
+  dash.draw(k + '-n', (el) => { const r = owRow(m); setText(el, r && r.note ? r.note : ''); });
+}
+
 dash.draw('k-subs-chg', (el) => {
   const v = ytVal('Subscriber change');
   if (v === null) { setText(el, '—'); return; }
