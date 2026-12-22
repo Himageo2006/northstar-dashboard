@@ -1,6 +1,4 @@
 date,app,platform,ad_revenue_usd,ad_users,ad_impressions
-2026-10-22,Kingdom Rise,Android,0.0000,95,10
-2026-10-22,Benny's Farm,Android,0.0200,213,43
 2026-10-23,Kingdom Rise,Android,0.0000,113,25
 2026-10-23,Benny's Farm,iOS,0.0000,2,0
 2026-10-23,Benny's Farm,Android,0.0100,212,55
@@ -223,3 +221,6 @@ date,app,platform,ad_revenue_usd,ad_users,ad_impressions
 2026-12-20,Kingdom Rise,Android,0.0100,13,29
 2026-12-20,Benny's Farm,iOS,0.1500,7,35
 2026-12-20,Benny's Farm,Android,0.0000,23,20
+2026-12-21,Benny's Farm,iOS,0.3000,4,55
+2026-12-21,Benny's Farm,Android,0.0000,22,17
+2026-12-21,Kingdom Rise,Android,0.0000,13,5
