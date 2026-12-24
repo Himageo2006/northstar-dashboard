@@ -1,31 +1,4 @@
 date,app,downloads,impressions,page_views
-2026-10-02,Kingdom Rise,3,359,29
-2026-10-03,Kingdom Rise,3,318,21
-2026-10-04,Kingdom Rise,2,291,16
-2026-10-05,Kingdom Rise,0,223,10
-2026-10-06,Kingdom Rise,1,194,10
-2026-10-07,Kingdom Rise,0,195,10
-2026-10-08,Kingdom Rise,2,224,12
-2026-10-09,Kingdom Rise,2,195,17
-2026-10-10,Kingdom Rise,0,214,11
-2026-10-11,Kingdom Rise,2,241,12
-2026-10-12,Kingdom Rise,0,270,4
-2026-10-13,Kingdom Rise,3,187,10
-2026-10-14,Kingdom Rise,1,261,16
-2026-10-15,Kingdom Rise,2,207,9
-2026-10-16,Kingdom Rise,1,229,11
-2026-10-17,Kingdom Rise,1,217,6
-2026-10-18,Kingdom Rise,2,243,16
-2026-10-19,Kingdom Rise,2,179,16
-2026-10-20,Kingdom Rise,1,259,36
-2026-10-21,Benny's Farm,0,12,0
-2026-10-21,Kingdom Rise,0,198,7
-2026-10-22,Benny's Farm,0,13,0
-2026-10-22,Kingdom Rise,1,172,14
-2026-10-23,Benny's Farm,2,19,1
-2026-10-23,Kingdom Rise,0,138,5
-2026-10-24,Benny's Farm,0,46,3
-2026-10-24,Kingdom Rise,2,145,14
 2026-10-25,Benny's Farm,0,91,8
 2026-10-25,Kingdom Rise,3,213,35
 2026-10-26,Benny's Farm,0,27,1
@@ -149,7 +122,87 @@ date,app,downloads,impressions,page_views
 2026-12-01,Kingdom Rise,0,144,11
 2026-12-01,Captain Whiskers,2,123,30
 2026-12-01,Mud Engineer Pro,20,220,93
-2026-12-02,Benny's Farm,10,1584,62
+2026-12-02,Benny's Farm,10,1588,62
 2026-12-02,Kingdom Rise,1,115,9
 2026-12-02,Captain Whiskers,1,89,14
-2026-12-02,Mud Engineer Pro,18,201,93
+2026-12-02,Mud Engineer Pro,18,203,95
+2026-12-03,Benny's Farm,12,1900,86
+2026-12-03,Kingdom Rise,2,120,6
+2026-12-03,Captain Whiskers,0,98,8
+2026-12-03,Mud Engineer Pro,38,233,110
+2026-12-04,Benny's Farm,9,1586,55
+2026-12-04,Kingdom Rise,1,155,12
+2026-12-04,Captain Whiskers,3,122,20
+2026-12-04,Mud Engineer Pro,40,244,92
+2026-12-05,Benny's Farm,7,1446,55
+2026-12-05,Kingdom Rise,2,141,12
+2026-12-05,Captain Whiskers,0,84,3
+2026-12-05,Mud Engineer Pro,37,319,113
+2026-12-06,Benny's Farm,5,984,55
+2026-12-06,Kingdom Rise,3,157,6
+2026-12-06,Captain Whiskers,0,109,17
+2026-12-06,Mud Engineer Pro,29,342,91
+2026-12-07,Benny's Farm,2,835,40
+2026-12-07,Kingdom Rise,2,152,13
+2026-12-07,Captain Whiskers,1,105,17
+2026-12-07,Mud Engineer Pro,21,226,48
+2026-12-08,Benny's Farm,3,731,61
+2026-12-08,Kingdom Rise,1,148,6
+2026-12-08,Captain Whiskers,0,175,23
+2026-12-08,Mud Engineer Pro,23,233,53
+2026-12-09,Benny's Farm,10,762,64
+2026-12-09,Kingdom Rise,1,130,10
+2026-12-09,Captain Whiskers,1,199,30
+2026-12-09,Mud Engineer Pro,35,274,80
+2026-12-10,Benny's Farm,8,888,40
+2026-12-10,Kingdom Rise,1,128,7
+2026-12-10,Captain Whiskers,3,125,18
+2026-12-10,Mud Engineer Pro,35,275,91
+2026-12-11,Benny's Farm,2,731,48
+2026-12-11,Kingdom Rise,0,142,6
+2026-12-11,Captain Whiskers,0,170,35
+2026-12-11,Mud Engineer Pro,27,332,107
+2026-12-12,Benny's Farm,3,728,53
+2026-12-12,Kingdom Rise,0,132,3
+2026-12-12,Captain Whiskers,0,158,24
+2026-12-12,Mud Engineer Pro,26,282,69
+2026-12-13,Benny's Farm,3,999,25
+2026-12-13,Kingdom Rise,0,95,7
+2026-12-13,Captain Whiskers,1,111,12
+2026-12-13,Mud Engineer Pro,32,231,68
+2026-12-14,Benny's Farm,7,775,39
+2026-12-14,Kingdom Rise,4,120,15
+2026-12-14,Captain Whiskers,1,47,3
+2026-12-14,Mud Engineer Pro,18,201,56
+2026-12-15,Benny's Farm,8,740,56
+2026-12-15,Kingdom Rise,2,112,7
+2026-12-15,Captain Whiskers,0,84,9
+2026-12-15,Mud Engineer Pro,22,201,52
+2026-12-16,Benny's Farm,1,565,19
+2026-12-16,Kingdom Rise,1,88,15
+2026-12-16,Captain Whiskers,1,120,20
+2026-12-16,Mud Engineer Pro,21,195,63
+2026-12-17,Benny's Farm,1,554,40
+2026-12-17,Kingdom Rise,0,74,1
+2026-12-17,Captain Whiskers,1,128,19
+2026-12-17,Mud Engineer Pro,23,251,76
+2026-12-18,Benny's Farm,2,586,43
+2026-12-18,Kingdom Rise,0,101,9
+2026-12-18,Captain Whiskers,1,133,17
+2026-12-18,Mud Engineer Pro,18,228,86
+2026-12-19,Benny's Farm,3,563,41
+2026-12-19,Kingdom Rise,1,119,12
+2026-12-19,Captain Whiskers,2,135,20
+2026-12-19,Mud Engineer Pro,27,314,94
+2026-12-20,Benny's Farm,8,766,58
+2026-12-20,Kingdom Rise,0,117,7
+2026-12-20,Captain Whiskers,2,103,22
+2026-12-20,Mud Engineer Pro,25,264,93
+2026-12-21,Benny's Farm,5,881,49
+2026-12-21,Kingdom Rise,0,87,3
+2026-12-21,Captain Whiskers,1,84,7
+2026-12-21,Mud Engineer Pro,19,281,69
+2026-12-22,Benny's Farm,5,845,50
+2026-12-22,Kingdom Rise,0,81,1
+2026-12-22,Captain Whiskers,0,123,28
+2026-12-22,Mud Engineer Pro,25,408,115
